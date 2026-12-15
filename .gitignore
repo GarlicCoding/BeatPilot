@@ -1,0 +1,37 @@
+# Node / web game
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.vite/
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+
+# AI outputs: keep small reports (md/png/csv), ignore large media & scratch
+ai/results/*.gif
+ai/results/*.mp4
+ai/results/*.wav
+ai/results/tmp/
+*.replay.tmp.json
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Secrets
+.env
+.env.*

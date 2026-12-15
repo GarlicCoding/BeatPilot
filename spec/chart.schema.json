@@ -1,0 +1,177 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://beatpilot.dev/spec/chart.schema.json",
+  "title": "BeatPilot chart",
+  "description": "Chart format v1 (docs/SPEC.md \u00a72). Cross-note rules that JSON Schema cannot express are enforced identically by parseChart (game/src/core/chart.ts, the reference) and validate_chart (ai/beatpilot/chart.py): notes sorted by (t, lane); within a lane, next.t > prev.t + (prev.dur || 0) + laneGapMs (60, spec/rules.json). Numbers must be finite (no NaN/Infinity); 'non-empty' strings must contain a non-whitespace character (JavaScript trim semantics). Shared accept/reject fixtures run by both test suites: spec/chart_cases/.",
+  "type": "object",
+  "required": [
+    "version",
+    "meta",
+    "notes"
+  ],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "meta": {
+      "$ref": "#/$defs/meta"
+    },
+    "notes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/note"
+      }
+    }
+  },
+  "$defs": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "artist",
+        "bpm",
+        "offsetMs",
+        "level",
+        "lengthMs",
+        "audio"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "description": "Slug; also the file name charts/<id>.json."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "artist": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "bpm": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1000
+        },
+        "offsetMs": {
+          "type": "number",
+          "description": "Time of the first beat in ms (beat grid origin)."
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 20
+        },
+        "lengthMs": {
+          "type": "integer",
+          "exclusiveMinimum": 0
+        },
+        "audio": {
+          "$ref": "#/$defs/audio"
+        }
+      }
+    },
+    "audio": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "seed",
+            "style"
+          ],
+          "properties": {
+            "type": {
+              "const": "synth"
+            },
+            "seed": {
+              "type": "integer"
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "src"
+          ],
+          "properties": {
+            "type": {
+              "const": "file"
+            },
+            "src": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        }
+      ]
+    },
+    "note": {
+      "type": "object",
+      "required": [
+        "t",
+        "lane",
+        "type"
+      ],
+      "properties": {
+        "t": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Hit time in ms from song start."
+        },
+        "lane": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "type": {
+          "enum": [
+            "tap",
+            "hold"
+          ]
+        },
+        "dur": {
+          "type": "integer",
+          "minimum": 0,
+          "description": "Hold duration in ms. Holds: >= minHoldDur (100). Taps omit it (0 tolerated)."
+        }
+      },
+      "if": {
+        "properties": {
+          "type": {
+            "const": "hold"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "dur"
+        ],
+        "properties": {
+          "dur": {
+            "minimum": 100
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "dur": {
+            "const": 0
+          }
+        }
+      }
+    }
+  }
+}

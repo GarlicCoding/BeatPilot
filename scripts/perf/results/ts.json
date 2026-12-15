@@ -1,0 +1,425 @@
+{
+  "meta": {
+    "node": "v22.23.5",
+    "cpus": 2,
+    "cpuModel": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+    "timerOverheadNs": 64.87145,
+    "budgetMs": 1500,
+    "loadavg": [
+      4.83,
+      3.31,
+      1.51
+    ],
+    "date": "2026-12-15T09:01:55.668Z"
+  },
+  "rows": [
+    {
+      "lang": "ts",
+      "engine": "cursor",
+      "notes": 1000,
+      "fingerprint": 2222998678,
+      "inputs": 2000,
+      "heapBytes": 93888,
+      "bytesPerNote": 93.888,
+      "replay": {
+        "nsPerInput": 103.639,
+        "cpuNsPerInput": 104,
+        "nsPerEvent": 64.93671679197995,
+        "judgments": 1192,
+        "complete": true,
+        "done": 2000,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps60": {
+        "frames": 7558,
+        "totalFrames": 7558,
+        "complete": true,
+        "nsPerFrame": 259.0034400635089,
+        "cpuNsPerFrame": 255.093940195819,
+        "nsPerUpdate": 46.54096069066332,
+        "projectedRunMs": 1.9575480000000003,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps240": {
+        "frames": 30229,
+        "totalFrames": 30229,
+        "complete": true,
+        "nsPerFrame": 637.5632339806147,
+        "cpuNsPerFrame": 178.80181282874062,
+        "nsPerUpdate": 22.870155742843778,
+        "projectedRunMs": 19.272899,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      }
+    },
+    {
+      "lang": "ts",
+      "engine": "naive",
+      "notes": 1000,
+      "fingerprint": 2222998678,
+      "noisy": {
+        "cursor": {
+          "score": 552852,
+          "accuracy": 55.285234899328856,
+          "maxCombo": 28,
+          "counts": {
+            "PERFECT": 395,
+            "GREAT": 270,
+            "GOOD": 250,
+            "MISS": 277
+          }
+        },
+        "naive": {
+          "score": 552852,
+          "accuracy": 55.285234899328856,
+          "maxCombo": 28,
+          "counts": {
+            "PERFECT": 395,
+            "GREAT": 270,
+            "GOOD": 250,
+            "MISS": 277
+          }
+        },
+        "verdict": "identical"
+      },
+      "inputs": 2000,
+      "heapBytes": 81552,
+      "bytesPerNote": 81.552,
+      "replay": {
+        "nsPerInput": 38248.187,
+        "cpuNsPerInput": 17438.5,
+        "nsPerEvent": 23965.029448621553,
+        "judgments": 1192,
+        "complete": true,
+        "done": 2000,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps60": {
+        "frames": 7558,
+        "totalFrames": 7558,
+        "complete": true,
+        "nsPerFrame": 12052.870071447473,
+        "cpuNsPerFrame": 5605.980418100026,
+        "nsPerUpdate": 8205.504972334404,
+        "projectedRunMs": 91.095592,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps240": {
+        "frames": 30229,
+        "totalFrames": 30229,
+        "complete": true,
+        "nsPerFrame": 5652.508452148599,
+        "cpuNsPerFrame": 2963.5449402891263,
+        "nsPerUpdate": 4921.2329199723445,
+        "projectedRunMs": 170.869678,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 1192,
+          "counts": {
+            "PERFECT": 1192,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "check60": "identical",
+      "check240": "identical",
+      "checkReplay": "identical"
+    },
+    {
+      "lang": "ts",
+      "engine": "cursor",
+      "notes": 10000,
+      "fingerprint": 3675215494,
+      "inputs": 20000,
+      "heapBytes": 899736,
+      "bytesPerNote": 89.9736,
+      "replay": {
+        "nsPerInput": 99.22975,
+        "cpuNsPerInput": 237.3,
+        "nsPerEvent": 62.03798061894342,
+        "judgments": 11990,
+        "complete": true,
+        "done": 20000,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 11990,
+          "counts": {
+            "PERFECT": 11990,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps60": {
+        "frames": 74772,
+        "totalFrames": 74772,
+        "complete": true,
+        "nsPerFrame": 369.94354838709677,
+        "cpuNsPerFrame": 201.46578933290536,
+        "nsPerUpdate": 94.27108998782614,
+        "projectedRunMs": 27.661419,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 11990,
+          "counts": {
+            "PERFECT": 11990,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps240": {
+        "frames": 299085,
+        "totalFrames": 299085,
+        "complete": true,
+        "nsPerFrame": 339.4948559773977,
+        "cpuNsPerFrame": 169.79119648260527,
+        "nsPerUpdate": 175.88492026301674,
+        "projectedRunMs": 101.537819,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 11990,
+          "counts": {
+            "PERFECT": 11990,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      }
+    },
+    {
+      "lang": "ts",
+      "engine": "naive",
+      "notes": 10000,
+      "fingerprint": 3675215494,
+      "noisy": {
+        "cursor": {
+          "score": 527156,
+          "accuracy": 52.71559633027523,
+          "maxCombo": 30,
+          "counts": {
+            "PERFECT": 3846,
+            "GREAT": 2417,
+            "GOOD": 2609,
+            "MISS": 3118
+          }
+        },
+        "naive": {
+          "score": 527156,
+          "accuracy": 52.71559633027523,
+          "maxCombo": 30,
+          "counts": {
+            "PERFECT": 3846,
+            "GREAT": 2417,
+            "GOOD": 2609,
+            "MISS": 3118
+          }
+        },
+        "verdict": "identical"
+      },
+      "inputs": 20000,
+      "heapBytes": 805984,
+      "bytesPerNote": 80.5984,
+      "replay": {
+        "nsPerInput": 146473.31851708074,
+        "cpuNsPerInput": 72376.26164596273,
+        "nsPerEvent": 91636.98081360049,
+        "judgments": 6166,
+        "complete": false,
+        "done": 10304,
+        "score": null
+      },
+      "fps60": {
+        "frames": 8192,
+        "totalFrames": 74772,
+        "complete": false,
+        "nsPerFrame": 187545.60388183594,
+        "cpuNsPerFrame": 69134.3994140625,
+        "nsPerUpdate": 122088.52857443316,
+        "projectedRunMs": 14023.159893452637,
+        "score": null
+      },
+      "fps240": {
+        "frames": 10240,
+        "totalFrames": 299085,
+        "complete": false,
+        "nsPerFrame": 148172.02666015626,
+        "cpuNsPerFrame": 58355.46875,
+        "nsPerUpdate": 126315.85569846413,
+        "projectedRunMs": 44316.03059365283,
+        "score": null
+      },
+      "check60": "n/a (naive sampled)",
+      "check240": "n/a (naive sampled)",
+      "checkReplay": "n/a (naive sampled)"
+    },
+    {
+      "lang": "ts",
+      "engine": "cursor",
+      "notes": 100000,
+      "fingerprint": 785505548,
+      "inputs": 200000,
+      "heapBytes": 9077672,
+      "bytesPerNote": 90.77672,
+      "replay": {
+        "nsPerInput": 508.804405,
+        "cpuNsPerInput": 190.835,
+        "nsPerEvent": 317.89844269848953,
+        "judgments": 120105,
+        "complete": true,
+        "done": 200000,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 120105,
+          "counts": {
+            "PERFECT": 120105,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps60": {
+        "frames": 748090,
+        "totalFrames": 748090,
+        "complete": true,
+        "nsPerFrame": 496.91325508962825,
+        "cpuNsPerFrame": 211.41974896068655,
+        "nsPerUpdate": 213.5601558182334,
+        "projectedRunMs": 371.735837,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 120105,
+          "counts": {
+            "PERFECT": 120105,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      },
+      "fps240": {
+        "frames": 2992354,
+        "totalFrames": 2992354,
+        "complete": true,
+        "nsPerFrame": 218.31604917065295,
+        "cpuNsPerFrame": 169.92140635767024,
+        "nsPerUpdate": 57.31966073985614,
+        "projectedRunMs": 653.278903,
+        "score": {
+          "score": 1000000,
+          "accuracy": 100,
+          "maxCombo": 120105,
+          "counts": {
+            "PERFECT": 120105,
+            "GREAT": 0,
+            "GOOD": 0,
+            "MISS": 0
+          }
+        }
+      }
+    },
+    {
+      "lang": "ts",
+      "engine": "naive",
+      "notes": 100000,
+      "fingerprint": 785505548,
+      "noisy": null,
+      "inputs": 200000,
+      "heapBytes": 8002120,
+      "bytesPerNote": 80.0212,
+      "replay": {
+        "nsPerInput": 1530340.7685546875,
+        "cpuNsPerInput": 1249751.953125,
+        "nsPerEvent": 953204.9555961071,
+        "judgments": 620,
+        "complete": false,
+        "done": 1024,
+        "score": null
+      },
+      "fps60": {
+        "frames": 1024,
+        "totalFrames": 748090,
+        "complete": false,
+        "nsPerFrame": 1679018.3681640625,
+        "cpuNsPerFrame": 1097940.4296875,
+        "nsPerUpdate": 1089741.0269875247,
+        "projectedRunMs": 1256056.8510398534,
+        "score": null
+      },
+      "fps240": {
+        "frames": 1792,
+        "totalFrames": 2992354,
+        "complete": false,
+        "nsPerFrame": 912355.54296875,
+        "cpuNsPerFrame": 839080.3571428572,
+        "nsPerUpdate": 813564.1570098568,
+        "projectedRunMs": 2730090.758424711,
+        "score": null
+      },
+      "check60": "n/a (naive sampled)",
+      "check240": "n/a (naive sampled)",
+      "checkReplay": "n/a (naive sampled)"
+    }
+  ]
+}

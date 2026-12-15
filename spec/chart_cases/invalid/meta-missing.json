@@ -1,0 +1,29 @@
+{
+  "description": "meta is required.",
+  "input": {
+    "version": 1,
+    "notes": [
+      {
+        "t": 1000,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "t": 1000,
+        "lane": 3,
+        "type": "tap"
+      },
+      {
+        "t": 1500,
+        "lane": 2,
+        "type": "hold",
+        "dur": 400
+      }
+    ]
+  },
+  "expect": {
+    "valid": false,
+    "path": "meta",
+    "match": "expected an object"
+  }
+}

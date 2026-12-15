@@ -1,0 +1,45 @@
+{
+  "description": "offsetMs must be finite.",
+  "input": {
+    "version": 1,
+    "meta": {
+      "id": "case-base",
+      "title": "Case Base",
+      "artist": "BeatPilot Synth",
+      "bpm": 120,
+      "offsetMs": {
+        "$float": "-Infinity"
+      },
+      "level": 5,
+      "lengthMs": 10000,
+      "audio": {
+        "type": "synth",
+        "seed": 7,
+        "style": "electro"
+      }
+    },
+    "notes": [
+      {
+        "t": 1000,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "t": 1000,
+        "lane": 3,
+        "type": "tap"
+      },
+      {
+        "t": 1500,
+        "lane": 2,
+        "type": "hold",
+        "dur": 400
+      }
+    ]
+  },
+  "expect": {
+    "valid": false,
+    "path": "meta.offsetMs",
+    "match": "finite number"
+  }
+}

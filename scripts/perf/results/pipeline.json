@@ -1,0 +1,317 @@
+{
+ "meta": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "opencv": "5.0.0",
+  "cpus": 2,
+  "loadavg": [
+   4.77734375,
+   4.52197265625,
+   3.0595703125
+  ],
+  "seconds": 22.650943279266357,
+  "date": "2026-12-15T18:16:36+0900"
+ },
+ "vision": [
+  {
+   "chart": "paper-lantern-drift",
+   "notes": 78,
+   "agent": "vision",
+   "frames": 4063,
+   "complete": true,
+   "wallS": 4.047863754,
+   "fps": 1003.7393170620041,
+   "usPerFrame": {
+    "visible": 5.045399704651735,
+    "render": 173.84765001230616,
+    "act": 803.7298882599065,
+    "step": 11.46882574452375
+   },
+   "worstFrameUs": 8037.429,
+   "simRenderFps": 5253.152699697702,
+   "actFps": 1244.1990955008812,
+   "accuracy": 100.0,
+   "maxCombo": 96,
+   "counts": {
+    "PERFECT": 96,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   },
+   "level": 2
+  },
+  {
+   "chart": "glass-horizon",
+   "notes": 241,
+   "agent": "vision",
+   "frames": 4695,
+   "complete": true,
+   "wallS": 4.969120741,
+   "fps": 944.8351619355428,
+   "usPerFrame": {
+    "visible": 5.7136607028754,
+    "render": 153.72527305644303,
+    "act": 884.4149418530351,
+    "step": 12.449410436634718
+   },
+   "worstFrameUs": 5988.369,
+   "simRenderFps": 5817.730135674573,
+   "actFps": 1130.6909830184347,
+   "accuracy": 100.0,
+   "maxCombo": 262,
+   "counts": {
+    "PERFECT": 262,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   },
+   "level": 6
+  },
+  {
+   "chart": "kilowatt-comet",
+   "notes": 676,
+   "agent": "vision",
+   "frames": 5177,
+   "complete": true,
+   "wallS": 5.769004656,
+   "fps": 897.381837717137,
+   "usPerFrame": {
+    "visible": 7.446703689395402,
+    "render": 183.3898163028781,
+    "act": 906.3775725323546,
+    "step": 15.20046358895113
+   },
+   "worstFrameUs": 6123.27,
+   "simRenderFps": 4853.497574166225,
+   "actFps": 1103.2929656523506,
+   "accuracy": 100.0,
+   "maxCombo": 689,
+   "counts": {
+    "PERFECT": 689,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   },
+   "level": 10
+  }
+ ],
+ "oracle": [
+  {
+   "chart": "paper-lantern-drift",
+   "notes": 78,
+   "agent": "oracle",
+   "frames": 4063,
+   "complete": true,
+   "wallS": 0.525550622,
+   "fps": 7730.939380374284,
+   "usPerFrame": {
+    "visible": 2.733093034703421,
+    "render": 116.82273960127984,
+    "act": 2.028488801378292,
+    "step": 6.66107949790795
+   },
+   "worstFrameUs": 1564.617,
+   "simRenderFps": 7922.8685212897435,
+   "actFps": null,
+   "accuracy": 100.0,
+   "maxCombo": 96,
+   "counts": {
+    "PERFECT": 96,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "glass-horizon",
+   "notes": 241,
+   "agent": "oracle",
+   "frames": 4695,
+   "complete": true,
+   "wallS": 1.024607797,
+   "fps": 4582.2411402165035,
+   "usPerFrame": {
+    "visible": 6.4145661341853035,
+    "render": 191.23700851970182,
+    "act": 4.688184664536742,
+    "step": 13.830163365282214
+   },
+   "worstFrameUs": 4498.072,
+   "simRenderFps": 4728.540673849376,
+   "actFps": null,
+   "accuracy": 100.0,
+   "maxCombo": 262,
+   "counts": {
+    "PERFECT": 262,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  }
+ ],
+ "scaling": [
+  {
+   "chart": "perf-1000",
+   "notes": 1000,
+   "agent": "oracle",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 0.364998373,
+   "fps": 2739.738239874291,
+   "usPerFrame": {
+    "visible": 8.851644,
+    "render": 317.001433,
+    "act": 8.539081,
+    "step": 28.316366000000002
+   },
+   "worstFrameUs": 8004.237,
+   "simRenderFps": 2823.5072781250637,
+   "actFps": null,
+   "accuracy": 12.080536912751677,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "perf-1000",
+   "notes": 1000,
+   "agent": "vision",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 1.484340899,
+   "fps": 673.6996876348956,
+   "usPerFrame": {
+    "visible": 9.002509,
+    "render": 272.399426,
+    "act": 1181.347172,
+    "step": 19.236728
+   },
+   "worstFrameUs": 6930.908,
+   "simRenderFps": 3326.2521527379204,
+   "actFps": 846.491212491767,
+   "accuracy": 12.080536912751677,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "perf-10000",
+   "notes": 10000,
+   "agent": "oracle",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 0.258623786,
+   "fps": 3866.620373425358,
+   "usPerFrame": {
+    "visible": 5.815456,
+    "render": 232.663445,
+    "act": 5.174719,
+    "step": 13.50467
+   },
+   "worstFrameUs": 2310.867,
+   "simRenderFps": 3968.512693234274,
+   "actFps": null,
+   "accuracy": 1.201000834028357,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "perf-10000",
+   "notes": 10000,
+   "agent": "vision",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 1.412009474,
+   "fps": 708.2105456184779,
+   "usPerFrame": {
+    "visible": 8.452943,
+    "render": 258.049574,
+    "act": 1120.088256,
+    "step": 23.337774
+   },
+   "worstFrameUs": 6893.189,
+   "simRenderFps": 3450.175945345017,
+   "actFps": 892.7867912579917,
+   "accuracy": 1.201000834028357,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "perf-100000",
+   "notes": 100000,
+   "agent": "oracle",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 0.279957454,
+   "fps": 3571.971332472541,
+   "usPerFrame": {
+    "visible": 6.186825,
+    "render": 244.140687,
+    "act": 5.497739999999999,
+    "step": 22.52862
+   },
+   "worstFrameUs": 7438.627,
+   "simRenderFps": 3664.935043497575,
+   "actFps": null,
+   "accuracy": 0.11989509179467965,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  },
+  {
+   "chart": "perf-100000",
+   "notes": 100000,
+   "agent": "vision",
+   "frames": 1000,
+   "complete": false,
+   "wallS": 1.406647273,
+   "fps": 710.9102752300292,
+   "usPerFrame": {
+    "visible": 8.225026,
+    "render": 257.382289,
+    "act": 1121.977977,
+    "step": 16.909836
+   },
+   "worstFrameUs": 5938.222,
+   "simRenderFps": 3539.6081139158873,
+   "actFps": 891.2830915575092,
+   "accuracy": 0.11989509179467965,
+   "maxCombo": 144,
+   "counts": {
+    "PERFECT": 144,
+    "GREAT": 0,
+    "GOOD": 0,
+    "MISS": 0
+   }
+  }
+ ],
+ "micro": {
+  "visibleNotes": 10,
+  "renderUs": 235.89238,
+  "renderEmptyUs": 59.00608999999999,
+  "actStaticSceneUs": 840.314425,
+  "cvInRangeFullFrameUs": 209.66387
+ }
+}

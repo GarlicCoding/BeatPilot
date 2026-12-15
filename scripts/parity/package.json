@@ -1,0 +1,14 @@
+{
+  "name": "beatpilot-parity",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Headless web<->Python pixel-parity harness (see docs/PARITY.md). Does not touch game/.",
+  "scripts": {
+    "render": "node render_web.mjs"
+  },
+  "devDependencies": {
+    "canvas": "^3.2.5",
+    "esbuild": "^0.28.2"
+  }
+}

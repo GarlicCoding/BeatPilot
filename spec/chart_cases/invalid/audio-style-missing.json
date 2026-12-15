@@ -1,0 +1,42 @@
+{
+  "description": "synth style is required.",
+  "input": {
+    "version": 1,
+    "meta": {
+      "id": "case-base",
+      "title": "Case Base",
+      "artist": "BeatPilot Synth",
+      "bpm": 120,
+      "offsetMs": 0,
+      "level": 5,
+      "lengthMs": 10000,
+      "audio": {
+        "type": "synth",
+        "seed": 1
+      }
+    },
+    "notes": [
+      {
+        "t": 1000,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "t": 1000,
+        "lane": 3,
+        "type": "tap"
+      },
+      {
+        "t": 1500,
+        "lane": 2,
+        "type": "hold",
+        "dur": 400
+      }
+    ]
+  },
+  "expect": {
+    "valid": false,
+    "path": "meta.audio.style",
+    "match": "expected a string"
+  }
+}

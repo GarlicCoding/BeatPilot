@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0f1a" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="BeatPilot chart editor: create and test 4-lane rhythm game charts in the browser." />
+    <link rel="icon" href="./icons/favicon.svg" type="image/svg+xml" />
+    <title>BeatPilot — Chart Editor</title>
+  </head>
+  <body>
+    <noscript>The BeatPilot chart editor needs JavaScript.</noscript>
+    <header class="ed-bar" role="toolbar" aria-label="Editor toolbar">
+      <h1 class="ed-logo"><b>Beat</b><i>Pilot</i><small>Chart Editor</small></h1>
+      <div class="ed-group">
+        <button class="ed-btn" id="ed-new" title="New chart">New</button>
+        <select class="ed-select" id="ed-builtin" aria-label="Open a built-in chart">
+          <option value="">Open built-in…</option>
+        </select>
+        <button class="ed-btn" id="ed-import" title="Import chart JSON">Import</button>
+        <input class="ed-file" id="ed-file" type="file" accept=".json,application/json" />
+        <button class="ed-btn primary" id="ed-export" title="Export chart JSON (Ctrl+S)">Export</button>
+      </div>
+      <div class="ed-group">
+        <button class="ed-btn" id="ed-undo" title="Undo (Ctrl+Z)">Undo</button>
+        <button class="ed-btn" id="ed-redo" title="Redo (Ctrl+Y)">Redo</button>
+        <button class="ed-btn danger" id="ed-delete" title="Delete selection (Del)">Delete</button>
+      </div>
+      <div class="ed-group">
+        <label for="ed-snap">Snap</label>
+        <select class="ed-select" id="ed-snap" title="Snap division ([ / ])"></select>
+        <button class="ed-btn" id="ed-snap-on" aria-pressed="true" title="Toggle snapping (S)">On</button>
+      </div>
+      <div class="ed-group">
+        <button class="ed-btn" id="ed-zoom-out" title="Zoom out (-)">−</button>
+        <button class="ed-btn" id="ed-zoom-in" title="Zoom in (+)">+</button>
+      </div>
+      <div class="ed-group">
+        <button class="ed-btn primary" id="ed-play" title="Play / pause preview (Space)">Play</button>
+        <button class="ed-btn" id="ed-stop" title="Stop and return to cursor (Enter)">Stop</button>
+        <span class="ed-time" id="ed-time" aria-live="off">0:00.000</span>
+      </div>
+      <p class="ed-status" id="ed-status" role="status" aria-live="polite"></p>
+    </header>
+    <main class="ed-main">
+      <section class="ed-timeline" id="ed-timeline" aria-label="Timeline">
+        <canvas class="ed-canvas" id="ed-canvas" tabindex="0" aria-label="Chart timeline: click a lane to add a note, drag to create a hold"></canvas>
+      </section>
+      <aside class="ed-side" id="ed-side" aria-label="Chart settings and checks"></aside>
+    </main>
+    <script type="module" src="/src/editor/view/main.ts"></script>
+  </body>
+</html>

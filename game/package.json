@@ -1,0 +1,29 @@
+{
+  "name": "beatpilot-game",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/copy-charts.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/copy-charts.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "format": "prettier --write \"src/**/*.{ts,css}\" \"*.{js,ts,json}\"",
+    "format:check": "prettier --check \"src/**/*.{ts,css}\" \"*.{js,ts,json}\""
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "^7.0.2",
+    "typescript-eslint": "^8.75.0",
+    "typescript-for-lint": "npm:typescript@~6.0.3",
+    "vite": "^8.4.3",
+    "vitest": "^5.1.2"
+  }
+}

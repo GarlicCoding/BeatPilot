@@ -1,0 +1,49 @@
+[project]
+name = "beatpilot"
+version = "0.1.0"
+description = "AI players (computer vision + reinforcement learning) and auto-charter for the BeatPilot rhythm game"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "opencv-python-headless>=4.8", "gymnasium>=0.29", "scipy>=1.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5", "matplotlib>=3.8", "mypy>=1.10"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["beatpilot*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.flake8-bugbear]
+# frozen dataclasses: safe to use as argument defaults
+extend-immutable-calls = ["beatpilot.charter.onset.OnsetParams", "beatpilot.charter.core.CharterConfig"]
+
+[tool.setuptools.package-data]
+beatpilot = ["py.typed"]
+
+[tool.mypy]
+files = ["beatpilot"]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+warn_return_any = true
+warn_unused_ignores = false  # cv2 ships stubs in some versions, not others
+warn_redundant_casts = true
+no_implicit_optional = true
+strict_equality = true
+
+[[tool.mypy.overrides]]
+module = ["cv2", "cv2.*", "gymnasium", "gymnasium.*", "scipy", "scipy.*", "matplotlib", "matplotlib.*",
+          "imageio", "imageio.*", "PIL", "PIL.*"]
+ignore_missing_imports = true

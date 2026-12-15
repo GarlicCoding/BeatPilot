@@ -1,0 +1,19 @@
+{
+  "lanes": 4,
+  "defaultKeys": ["KeyD", "KeyF", "KeyJ", "KeyK"],
+  "windows": { "PERFECT": 35, "GREAT": 70, "GOOD": 110 },
+  "weights": { "PERFECT": 1.0, "GREAT": 0.7, "GOOD": 0.3, "MISS": 0.0 },
+  "holdReleaseTolerance": 110,
+  "minHoldDur": 100,
+  "laneGapMs": 60,
+  "maxScore": 1000000,
+  "ranks": [["S", 95], ["A", 90], ["B", 80], ["C", 70], ["D", 0]],
+  "playfield": {
+    "width": 480, "height": 720, "background": "#0b0f1a",
+    "laneX0": 80, "laneWidth": 80, "separatorColor": "#1f2a44",
+    "judgeY": 612, "judgeColor": "#ff4d6d", "judgeThickness": 4,
+    "noteWidth": 72, "noteHeight": 18, "holdWidth": 48, "holdAlpha": 0.45,
+    "noteColors": ["#4cc9f0", "#f1faee", "#f1faee", "#4cc9f0"],
+    "defaultSpeed": 0.6, "effectsMinY": 640
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "paper-lantern-drift",
+    "title": "Paper Lantern Drift",
+    "level": 2,
+    "bpm": 100,
+    "url": "charts/paper-lantern-drift.json"
+  },
+  {
+    "id": "morning-circuit",
+    "title": "Morning Circuit",
+    "level": 4,
+    "bpm": 118,
+    "url": "charts/morning-circuit.json"
+  },
+  {
+    "id": "glass-horizon",
+    "title": "Glass Horizon",
+    "level": 6,
+    "bpm": 132,
+    "url": "charts/glass-horizon.json"
+  },
+  {
+    "id": "prism-runner",
+    "title": "Prism Runner",
+    "level": 8,
+    "bpm": 150,
+    "url": "charts/prism-runner.json"
+  },
+  {
+    "id": "kilowatt-comet",
+    "title": "Kilowatt Comet",
+    "level": 10,
+    "bpm": 170,
+    "url": "charts/kilowatt-comet.json"
+  }
+]

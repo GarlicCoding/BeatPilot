@@ -1,0 +1,1627 @@
+[
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 120,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 23.818511611999952,
+  "label": "vision (120 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 120,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 23.79392834199996,
+  "label": "vision (120 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 120,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 21.766552760999957,
+  "label": "vision (120 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 120,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 29.02307149899991,
+  "label": "vision (120 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 120,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 30.417879647000063,
+  "label": "vision (120 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 120,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 28.818968401999996,
+  "label": "vision (120 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 120,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 29.367382697999915,
+  "label": "vision (120 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 120,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 26.63249012299991,
+  "label": "vision (120 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 120,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 21.90508659299985,
+  "label": "vision (120 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 120,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 30.03842628199982,
+  "label": "vision (120 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 120,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 43.68522744500001,
+  "label": "vision (120 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 120,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 41.110967141999936,
+  "label": "vision (120 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 120,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 60.67717144199992,
+  "label": "vision (120 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 120,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 65.43024188799995,
+  "label": "vision (120 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 120,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 34.57670141099993,
+  "label": "vision (120 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 12.446129196000129,
+  "label": "vision (60 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.53094061700017,
+  "label": "vision (60 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.44737384300015,
+  "label": "vision (60 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": false
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.038442770999836,
+  "label": "vision (60 fps, 16 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": false
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.08770479299983,
+  "label": "vision (60 fps, 33 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.56622986100001,
+  "label": "vision (60 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.257358610999972,
+  "label": "vision (60 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.099611285000037,
+  "label": "vision (60 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": false
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 11.114556552000067,
+  "label": "vision (60 fps, 16 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": false
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 87.93103448275862,
+  "score": 879310,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 104,
+   "GREAT": 70,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 12.082909394999888,
+  "label": "vision (60 fps, 33 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.917823706000036,
+  "label": "vision (60 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.972070539000015,
+  "label": "vision (60 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.079971194999871,
+  "label": "vision (60 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": false
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 9.276063766999869,
+  "label": "vision (60 fps, 16 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": false
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 88.77862595419847,
+  "score": 887786,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 164,
+   "GREAT": 98,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 8.865762415000063,
+  "label": "vision (60 fps, 33 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 11.450343344999965,
+  "label": "vision (60 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 11.276531920000025,
+  "label": "vision (60 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 11.598828522999838,
+  "label": "vision (60 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": false
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 17.078208009000036,
+  "label": "vision (60 fps, 16 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": false
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 19.671187437999833,
+  "label": "vision (60 fps, 33 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 16.96651095800007,
+  "label": "vision (60 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 16.178227265000032,
+  "label": "vision (60 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 17.134382942000002,
+  "label": "vision (60 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 16.0,
+   "compensate": false
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 16.04913055299994,
+  "label": "vision (60 fps, 16 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 33.0,
+   "compensate": false
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 89.94194484760523,
+  "score": 899419,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 458,
+   "GREAT": 231,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 15.307071416999861,
+  "label": "vision (60 fps, 33 ms latency uncompensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 30,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 7.278034267999828,
+  "label": "vision (30 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 30,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 4.418052704000047,
+  "label": "vision (30 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "paper-lantern-drift",
+   "fps": 30,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 3.8074650989999554,
+  "label": "vision (30 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 30,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 6.922411574999842,
+  "label": "vision (30 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 30,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 7.645864569000196,
+  "label": "vision (30 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "morning-circuit",
+   "fps": 30,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 7.688768008999887,
+  "label": "vision (30 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 30,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 6.554683786999931,
+  "label": "vision (30 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 30,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 4.195090753999921,
+  "label": "vision (30 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "glass-horizon",
+   "fps": 30,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 4.228123432000075,
+  "label": "vision (30 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 30,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 4.923208147999958,
+  "label": "vision (30 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 30,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 6.073853927999835,
+  "label": "vision (30 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "prism-runner",
+   "fps": 30,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 6.326723400999981,
+  "label": "vision (30 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 30,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 5.961452811000072,
+  "label": "vision (30 fps)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 30,
+   "latency_ms": 16.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 4.8006856199999675,
+  "label": "vision (30 fps, 16 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "vision",
+   "chart": "kilowatt-comet",
+   "fps": 30,
+   "latency_ms": 33.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 5.315966082000159,
+  "label": "vision (30 fps, 33 ms latency compensated)"
+ },
+ {
+  "config": {
+   "player": "autoplay",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.025472174000015002,
+  "label": "autoplay (60 fps)"
+ },
+ {
+  "config": {
+   "player": "rl",
+   "chart": "paper-lantern-drift",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Paper Lantern Drift",
+  "level": 2,
+  "bpm": 100.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 96,
+  "misses": 0,
+  "total": 96,
+  "counts": {
+   "PERFECT": 96,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.31294769100009034,
+  "label": "rl (60 fps)"
+ },
+ {
+  "config": {
+   "player": "autoplay",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.05933017300003485,
+  "label": "autoplay (60 fps)"
+ },
+ {
+  "config": {
+   "player": "rl",
+   "chart": "morning-circuit",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Morning Circuit",
+  "level": 4,
+  "bpm": 118.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 174,
+  "misses": 0,
+  "total": 174,
+  "counts": {
+   "PERFECT": 174,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.31711877300017477,
+  "label": "rl (60 fps)"
+ },
+ {
+  "config": {
+   "player": "autoplay",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.0724251720000666,
+  "label": "autoplay (60 fps)"
+ },
+ {
+  "config": {
+   "player": "rl",
+   "chart": "glass-horizon",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Glass Horizon",
+  "level": 6,
+  "bpm": 132.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 262,
+  "misses": 0,
+  "total": 262,
+  "counts": {
+   "PERFECT": 262,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.32213363899995784,
+  "label": "rl (60 fps)"
+ },
+ {
+  "config": {
+   "player": "autoplay",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.13033204900011697,
+  "label": "autoplay (60 fps)"
+ },
+ {
+  "config": {
+   "player": "rl",
+   "chart": "prism-runner",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Prism Runner",
+  "level": 8,
+  "bpm": 150.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 492,
+  "misses": 0,
+  "total": 492,
+  "counts": {
+   "PERFECT": 492,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.4894107699999495,
+  "label": "rl (60 fps)"
+ },
+ {
+  "config": {
+   "player": "autoplay",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 100.0,
+  "score": 1000000,
+  "max_combo": 689,
+  "misses": 0,
+  "total": 689,
+  "counts": {
+   "PERFECT": 689,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 0
+  },
+  "seconds": 0.2709262440000657,
+  "label": "autoplay (60 fps)"
+ },
+ {
+  "config": {
+   "player": "rl",
+   "chart": "kilowatt-comet",
+   "fps": 60,
+   "latency_ms": 0.0,
+   "compensate": true
+  },
+  "title": "Kilowatt Comet",
+  "level": 10,
+  "bpm": 170.0,
+  "accuracy": 99.70972423802613,
+  "score": 997097,
+  "max_combo": 375,
+  "misses": 2,
+  "total": 689,
+  "counts": {
+   "PERFECT": 687,
+   "GREAT": 0,
+   "GOOD": 0,
+   "MISS": 2
+  },
+  "seconds": 0.7698034400000324,
+  "label": "rl (60 fps)"
+ }
+]

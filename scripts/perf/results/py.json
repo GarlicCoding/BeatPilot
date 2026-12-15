@@ -1,0 +1,398 @@
+{
+ "meta": {
+  "python": "3.13.18",
+  "impl": "CPython",
+  "cpus": 2,
+  "machine": "x86_64",
+  "timerOverheadNs": 44.906,
+  "budgetS": 2.0,
+  "loadavg": [
+   2.15625,
+   2.2119140625,
+   1.53125
+  ],
+  "seconds": 41.617942094802856,
+  "date": "2026-12-15T18:07:18+0900",
+  "checks": [
+   "n=1000: chart fingerprint 0x84804496 == TS",
+   "n=1000: noisy replay cursor vs naive: identical (counts {'PERFECT': 395, 'GREAT': 270, 'GOOD': 250, 'MISS': 277}, maxCombo 28)",
+   "n=1000: noisy replay Python vs TS engine: identical",
+   "n=1000: perfect replay Python vs TS engine: identical",
+   "n=10000: chart fingerprint 0xdb0f5686 == TS",
+   "n=10000: noisy replay cursor vs naive: identical (counts {'PERFECT': 3846, 'GREAT': 2417, 'GOOD': 2609, 'MISS': 3118}, maxCombo 30)",
+   "n=10000: noisy replay Python vs TS engine: identical",
+   "n=10000: perfect replay Python vs TS engine: identical",
+   "n=100000: chart fingerprint 0x2ed1dd0c == TS",
+   "n=100000: perfect replay Python vs TS engine: identical"
+  ]
+ },
+ "rows": [
+  {
+   "lang": "py",
+   "engine": "cursor",
+   "notes": 1000,
+   "fingerprint": 2222998678,
+   "inputs": 2000,
+   "heapBytes": 160524,
+   "bytesPerNote": 160.524,
+   "replay": {
+    "nsPerInput": 2250.8285,
+    "cpuNsPerInput": 2251.7565,
+    "nsPerEvent": 1410.2935463659148,
+    "judgments": 1192,
+    "complete": true,
+    "done": 2000,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   },
+   "fps60": {
+    "frames": 7558,
+    "totalFrames": 7558,
+    "complete": true,
+    "nsPerFrame": 1624.4202169886214,
+    "cpuNsPerFrame": 1624.5869277586662,
+    "nsPerUpdate": 792.495296639216,
+    "projectedRunMs": 12.277368,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   },
+   "fps240": {
+    "frames": 30229,
+    "totalFrames": 30229,
+    "complete": true,
+    "nsPerFrame": 1166.9096232095008,
+    "cpuNsPerFrame": 1166.9548777663833,
+    "nsPerUpdate": 773.8355395814574,
+    "projectedRunMs": 35.274511,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   }
+  },
+  {
+   "lang": "py",
+   "engine": "naive",
+   "notes": 1000,
+   "fingerprint": 2222998678,
+   "inputs": 2000,
+   "heapBytes": 151296,
+   "bytesPerNote": 151.296,
+   "replay": {
+    "nsPerInput": 76626.746,
+    "cpuNsPerInput": 76628.75,
+    "nsPerEvent": 48011.745614035084,
+    "judgments": 1192,
+    "complete": true,
+    "done": 2000,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   },
+   "fps60": {
+    "frames": 7558,
+    "totalFrames": 7558,
+    "complete": true,
+    "nsPerFrame": 65293.76051865573,
+    "cpuNsPerFrame": 64654.244112199,
+    "nsPerUpdate": 43241.206992855135,
+    "projectedRunMs": 493.490242,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   },
+   "fps240": {
+    "frames": 30229,
+    "totalFrames": 30229,
+    "complete": true,
+    "nsPerFrame": 49884.805418637734,
+    "cpuNsPerFrame": 49318.25406067022,
+    "nsPerUpdate": 43911.647012021866,
+    "projectedRunMs": 1507.967783,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 1192,
+     "counts": {
+      "PERFECT": 1192,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 1192,
+     "judged": 1192,
+     "total": 1192
+    }
+   },
+   "check60": "identical",
+   "check240": "identical",
+   "checkReplay": "identical"
+  },
+  {
+   "lang": "py",
+   "engine": "cursor",
+   "notes": 10000,
+   "fingerprint": 3675215494,
+   "inputs": 20000,
+   "heapBytes": 1641964,
+   "bytesPerNote": 164.1964,
+   "replay": {
+    "nsPerInput": 4465.3538,
+    "cpuNsPerInput": 3386.2811,
+    "nsPerEvent": 2791.718537042826,
+    "judgments": 11990,
+    "complete": true,
+    "done": 20000,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 11990,
+     "counts": {
+      "PERFECT": 11990,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 11990,
+     "judged": 11990,
+     "total": 11990
+    }
+   },
+   "fps60": {
+    "frames": 74772,
+    "totalFrames": 74772,
+    "complete": true,
+    "nsPerFrame": 4489.870486278286,
+    "cpuNsPerFrame": 2685.7194538062377,
+    "nsPerUpdate": 2406.981417751765,
+    "projectedRunMs": 335.716596,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 11990,
+     "counts": {
+      "PERFECT": 11990,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 11990,
+     "judged": 11990,
+     "total": 11990
+    }
+   },
+   "fps240": {
+    "frames": 299085,
+    "totalFrames": 299085,
+    "complete": true,
+    "nsPerFrame": 2834.233592456994,
+    "cpuNsPerFrame": 1761.5351522142535,
+    "nsPerUpdate": 1859.9120483730715,
+    "projectedRunMs": 847.676754,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 11990,
+     "counts": {
+      "PERFECT": 11990,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 11990,
+     "judged": 11990,
+     "total": 11990
+    }
+   }
+  },
+  {
+   "lang": "py",
+   "engine": "naive",
+   "notes": 10000,
+   "fingerprint": 3675215494,
+   "inputs": 20000,
+   "heapBytes": 1559392,
+   "bytesPerNote": 155.9392,
+   "replay": {
+    "nsPerInput": 1360446.7879464286,
+    "cpuNsPerInput": 954843.6863839285,
+    "nsPerEvent": 847677.5535465925,
+    "judgments": 542,
+    "complete": false,
+    "done": 896,
+    "score": null
+   },
+   "fps60": {
+    "frames": 1280,
+    "totalFrames": 74772,
+    "complete": false,
+    "nsPerFrame": 1019067.6375,
+    "cpuNsPerFrame": 847689.671875,
+    "nsPerUpdate": 723347.6150937384,
+    "projectedRunMs": 76197.72539115,
+    "score": null
+   },
+   "fps240": {
+    "frames": 1280,
+    "totalFrames": 299085,
+    "complete": false,
+    "nsPerFrame": 1144634.37890625,
+    "cpuNsPerFrame": 810225.52421875,
+    "nsPerUpdate": 1041268.9510312496,
+    "projectedRunMs": 342342.9732151758,
+    "score": null
+   },
+   "check60": "n/a (naive sampled)",
+   "check240": "n/a (naive sampled)",
+   "checkReplay": "n/a (naive sampled)"
+  },
+  {
+   "lang": "py",
+   "engine": "cursor",
+   "notes": 100000,
+   "fingerprint": 785505548,
+   "inputs": 200000,
+   "heapBytes": 16471708,
+   "bytesPerNote": 164.71708,
+   "replay": {
+    "nsPerInput": 5953.808215,
+    "cpuNsPerInput": 3371.563475,
+    "nsPerEvent": 3719.9095390574967,
+    "judgments": 120105,
+    "complete": true,
+    "done": 200000,
+    "score": {
+     "score": 1000000,
+     "accuracy": 100.0,
+     "maxCombo": 120105,
+     "counts": {
+      "PERFECT": 120105,
+      "GREAT": 0,
+      "GOOD": 0,
+      "MISS": 0
+     },
+     "combo": 120105,
+     "judged": 120105,
+     "total": 120105
+    }
+   },
+   "fps60": {
+    "frames": 561152,
+    "totalFrames": 748090,
+    "complete": false,
+    "nsPerFrame": 3566.3145261889827,
+    "cpuNsPerFrame": 2391.2323488110173,
+    "nsPerUpdate": 1707.3628790084153,
+    "projectedRunMs": 2667.924233896716,
+    "score": null
+   },
+   "fps240": {
+    "frames": 993536,
+    "totalFrames": 2992354,
+    "complete": false,
+    "nsPerFrame": 2015.3513330166195,
+    "cpuNsPerFrame": 1310.141008478807,
+    "nsPerUpdate": 1354.0118268439035,
+    "projectedRunMs": 6030.644622757613,
+    "score": null
+   }
+  },
+  {
+   "lang": "py",
+   "engine": "naive",
+   "notes": 100000,
+   "fingerprint": 785505548,
+   "inputs": 200000,
+   "heapBytes": 15595040,
+   "bytesPerNote": 155.9504,
+   "replay": {
+    "nsPerInput": 13220332.265625,
+    "cpuNsPerInput": 9323886.5234375,
+    "nsPerEvent": 8335973.054187193,
+    "judgments": 75,
+    "complete": false,
+    "done": 128,
+    "score": null
+   },
+   "fps60": {
+    "frames": 256,
+    "totalFrames": 748090,
+    "complete": false,
+    "nsPerFrame": 8586809.19921875,
+    "cpuNsPerFrame": 8430868.64453125,
+    "nsPerUpdate": 6494641.691656275,
+    "projectedRunMs": 6423706.093843555,
+    "score": null
+   },
+   "fps240": {
+    "frames": 256,
+    "totalFrames": 2992354,
+    "complete": false,
+    "nsPerFrame": 5959840.03515625,
+    "cpuNsPerFrame": 5926797.55078125,
+    "nsPerUpdate": 5957702.42993752,
+    "projectedRunMs": 17833951.168559946,
+    "score": null
+   },
+   "check60": "n/a (naive sampled)",
+   "check240": "n/a (naive sampled)",
+   "checkReplay": "n/a (naive sampled)"
+  }
+ ]
+}

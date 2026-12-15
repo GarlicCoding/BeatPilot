@@ -1,0 +1,8704 @@
+{
+ "protocol": "for ev in events (file order): engine.update(ev.t); engine.input(ev). Finally engine.update(endTime).",
+ "cases": [
+  {
+   "name": "window_early_boundaries",
+   "description": "deltas -35,-36,-70,-71,-110,-111: inclusive boundaries; -111 is a ghost tap, note auto-misses",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "window_early_boundaries",
+     "title": "window_early_boundaries",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 7000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6000,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 965,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 985,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1964,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1984,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 2930,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2950,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 3929,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 3949,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 4890,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 4910,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 5889,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 5909,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 7000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 2,
+     "GOOD": 2,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 500000,
+    "scoreExact": "500000",
+    "accuracy": 50.0,
+    "accuracyExact": "50",
+    "maxCombo": 5,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 2,
+     "GOOD": 2,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 500000,
+    "accuracy": 50.0,
+    "maxCombo": 5,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      965,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1964,
+      1,
+      "head",
+      "GREAT"
+     ],
+     [
+      2930,
+      2,
+      "head",
+      "GREAT"
+     ],
+     [
+      3929,
+      3,
+      "head",
+      "GOOD"
+     ],
+     [
+      4890,
+      4,
+      "head",
+      "GOOD"
+     ],
+     [
+      7000,
+      5,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "window_late_boundaries",
+   "description": "deltas +35,+36,+70,+71,+110,+111; +111 press comes after the auto-miss and is a ghost",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "window_late_boundaries",
+     "title": "window_late_boundaries",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 7000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6000,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1035,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1055,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2036,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2056,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 3070,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 3090,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 4071,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 4091,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 5110,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 5130,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 6111,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 6131,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 7000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 2,
+     "GOOD": 2,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 500000,
+    "scoreExact": "500000",
+    "accuracy": 50.0,
+    "accuracyExact": "50",
+    "maxCombo": 5,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 2,
+     "GOOD": 2,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 500000,
+    "accuracy": 50.0,
+    "maxCombo": 5,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1035,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2036,
+      1,
+      "head",
+      "GREAT"
+     ],
+     [
+      3070,
+      2,
+      "head",
+      "GREAT"
+     ],
+     [
+      4071,
+      3,
+      "head",
+      "GOOD"
+     ],
+     [
+      5110,
+      4,
+      "head",
+      "GOOD"
+     ],
+     [
+      6111,
+      5,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "exact_hits_all_lanes",
+   "description": "delta 0 in every lane",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "exact_hits_all_lanes",
+     "title": "exact_hits_all_lanes",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2300,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1100,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 1300,
+      "lane": 3,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1100,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1120,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1200,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1220,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1300,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1320,
+     "lane": 3,
+     "down": false
+    }
+   ],
+   "endTime": 2300,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 4,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 4,
+    "combo": 4,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 4,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 4,
+    "combo": 4,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1100,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1200,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1300,
+      3,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ghost_taps_ignored",
+   "description": "presses with no candidate head (empty lane, too early, after judged) have no effect on score/combo",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "ghost_taps_ignored",
+     "title": "ghost_taps_ignored",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1500,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 500,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 520,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 700,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 720,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1000,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1300,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1320,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1350,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1370,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1800,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1820,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "ghost_at_minus_111_then_hit",
+   "description": "a ghost tap must not consume or penalise the note",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "ghost_at_minus_111_then_hit",
+     "title": "ghost_at_minus_111_then_hit",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 889,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 900,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "double_press_steals_next",
+   "description": "second press 40ms after a hit is within -110 of the next note (gap 150) -> next note GOOD",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "double_press_steals_next",
+     "title": "double_press_steals_next",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2150,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1150,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1010,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1040,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1050,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1150,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1170,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2150,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "scoreExact": "650000",
+    "accuracy": 65.0,
+    "accuracyExact": "65",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "accuracy": 65.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1040,
+      1,
+      "head",
+      "GOOD"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "repress_after_hit_is_ghost",
+   "description": "re-press after a hit, next note out of window -> ghost",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "repress_after_hit_is_ghost",
+     "title": "repress_after_hit_is_ghost",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2400,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1400,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1010,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1030,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1040,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1400,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1420,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2400,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1400,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "earliest_head_wins_not_closest",
+   "description": "notes 1000/1100, press 1090: earliest unjudged head (delta 90 GOOD), not the closer one",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "earliest_head_wins_not_closest",
+     "title": "earliest_head_wins_not_closest",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2100,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1100,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1090,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1095,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1100,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1120,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2100,
+   "expected": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "scoreExact": "650000",
+    "accuracy": 65.0,
+    "accuracyExact": "65",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "accuracy": 65.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true,
+    "events": [
+     [
+      1090,
+      0,
+      "head",
+      "GOOD"
+     ],
+     [
+      1100,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "good_edge_beats_closer_great",
+   "description": "press at +110 of note A is GOOD for A even though next note B is at delta -60",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "good_edge_beats_closer_great",
+     "title": "good_edge_beats_closer_great",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2170,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1170,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1110,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1120,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2170,
+   "expected": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 150000,
+    "scoreExact": "150000",
+    "accuracy": 15.0,
+    "accuracyExact": "15",
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 150000,
+    "accuracy": 15.0,
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1110,
+      0,
+      "head",
+      "GOOD"
+     ],
+     [
+      2170,
+      1,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "expired_head_skipped",
+   "description": "press at 1115: note@1000 already past +110 (auto-miss), note@1100 gets delta +15",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "expired_head_skipped",
+     "title": "expired_head_skipped",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2100,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1100,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1115,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1135,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2100,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "scoreExact": "500000",
+    "accuracy": 50.0,
+    "accuracyExact": "50",
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "accuracy": 50.0,
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1115,
+      0,
+      "head",
+      "MISS"
+     ],
+     [
+      1115,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "one_press_two_candidates",
+   "description": "single press judges only the earliest head; second auto-misses",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "one_press_two_candidates",
+     "title": "one_press_two_candidates",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2100,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1100,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1060,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1080,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 2100,
+   "expected": {
+    "notes": [
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 350000,
+    "scoreExact": "350000",
+    "accuracy": 35.0,
+    "accuracyExact": "35",
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 350000,
+    "accuracy": 35.0,
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1060,
+      0,
+      "head",
+      "GREAT"
+     ],
+     [
+      2100,
+      1,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "chord_three_lanes",
+   "description": "chord in lanes 0,1,3 with staggered presses; ghost in lane 2",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "chord_three_lanes",
+     "title": "chord_three_lanes",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1000,
+      "lane": 3,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1000,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1020,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1030,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1050,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1050,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1070,
+     "lane": 3,
+     "down": false
+    }
+   ],
+   "endTime": 2000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 900000,
+    "scoreExact": "900000",
+    "accuracy": 90.0,
+    "accuracyExact": "90",
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "A",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 900000,
+    "accuracy": 90.0,
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "A",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1030,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1050,
+      2,
+      "head",
+      "GREAT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "chord_partial",
+   "description": "chord with one lane missed, then a later hit",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "chord_partial",
+     "title": "chord_partial",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 2,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2020,
+     "lane": 2,
+     "down": false
+    }
+   ],
+   "endTime": 3000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "scoreExact": "2000000/3",
+    "accuracy": 66.66666666666667,
+    "accuracyExact": "200/3",
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "accuracy": 66.66666666666667,
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2000,
+      1,
+      "head",
+      "MISS"
+     ],
+     [
+      2000,
+      2,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "wrong_lane",
+   "description": "press in the wrong lane is a ghost; note auto-misses",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "wrong_lane",
+     "title": "wrong_lane",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 2000,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 0,
+    "scoreExact": "0",
+    "accuracy": 0.0,
+    "accuracyExact": "0",
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 0,
+    "accuracy": 0.0,
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      2000,
+      0,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "early_press_held_through_note",
+   "description": "key down at -200 (ghost) and held: holding never hits a tap",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "early_press_held_through_note",
+     "title": "early_press_held_through_note",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 800,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1300,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2000,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 0,
+    "scoreExact": "0",
+    "accuracy": 0.0,
+    "accuracyExact": "0",
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 1,
+    "judged": 1,
+    "score": 0,
+    "accuracy": 0.0,
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1300,
+      0,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "key_held_across_next_tap",
+   "description": "only key-down edges judge; staying down does not hit the next tap",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "key_held_across_next_tap",
+     "title": "key_held_across_next_tap",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2300,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1300,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1500,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2300,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "scoreExact": "500000",
+    "accuracy": 50.0,
+    "accuracyExact": "50",
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "accuracy": 50.0,
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      1,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "release_without_press",
+   "description": "key-ups with no active hold (incl. before any press) are ignored",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "release_without_press",
+     "title": "release_without_press",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 500,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 900,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1010,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2050,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 3000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2000,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_full",
+   "description": "hold pressed on time and released after the end: tail auto PERFECT at t+dur",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_full",
+     "title": "hold_full",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1600,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_release_at_tolerance",
+   "description": "release at exactly t+dur-110 is NOT a break",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_release_at_tolerance",
+     "title": "hold_release_at_tolerance",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1390,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1390,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_release_1ms_before_tolerance",
+   "description": "release at t+dur-111 is a hold break (tail MISS)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_release_1ms_before_tolerance",
+     "title": "hold_release_1ms_before_tolerance",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1389,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "scoreExact": "500000",
+    "accuracy": 50.0,
+    "accuracyExact": "50",
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 500000,
+    "accuracy": 50.0,
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1389,
+      0,
+      "tail",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_release_at_end",
+   "description": "release at exactly t+dur",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_release_at_end",
+     "title": "hold_release_at_end",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1500,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_never_released",
+   "description": "key never released: tail auto-completes PERFECT",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_never_released",
+     "title": "hold_never_released",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_head_auto_miss",
+   "description": "untouched hold: head MISS and tail MISS (counts 2 misses)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_head_auto_miss",
+     "title": "hold_head_auto_miss",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 2,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 2
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 0,
+    "scoreExact": "0",
+    "accuracy": 0.0,
+    "accuracyExact": "0",
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 2
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 0,
+    "accuracy": 0.0,
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      2500,
+      0,
+      "head",
+      "MISS"
+     ],
+     [
+      2500,
+      0,
+      "tail",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_late_press_after_head_expired",
+   "description": "pressing inside the body after the head expired: ghost",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_late_press_after_head_expired",
+     "title": "hold_late_press_after_head_expired",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1200,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1600,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 2
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 0,
+    "scoreExact": "0",
+    "accuracy": 0.0,
+    "accuracyExact": "0",
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 2
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 0,
+    "accuracy": 0.0,
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1200,
+      0,
+      "head",
+      "MISS"
+     ],
+     [
+      1200,
+      0,
+      "tail",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_head_good_early",
+   "description": "hold head at -110 (GOOD) held to end",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_head_good_early",
+     "title": "hold_head_good_early",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 3,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 890,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1500,
+     "lane": 3,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "scoreExact": "650000",
+    "accuracy": 65.0,
+    "accuracyExact": "65",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "accuracy": 65.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true,
+    "events": [
+     [
+      890,
+      0,
+      "head",
+      "GOOD"
+     ],
+     [
+      1500,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "short_hold_head_after_end",
+   "description": "dur=100 hold hit at +110 (after its end): tail PERFECT at once",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "short_hold_head_after_end",
+     "title": "short_hold_head_after_end",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2100,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 100
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1110,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1130,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2100,
+   "expected": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "scoreExact": "650000",
+    "accuracy": 65.0,
+    "accuracyExact": "65",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 650000,
+    "accuracy": 65.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "D",
+    "fullCombo": true,
+    "events": [
+     [
+      1110,
+      0,
+      "head",
+      "GOOD"
+     ],
+     [
+      1110,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "short_hold_instant_release",
+   "description": "dur=100, press and release both at t: r >= t+dur-110 -> PERFECT",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "short_hold_instant_release",
+     "title": "short_hold_instant_release",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2100,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 1,
+      "type": "hold",
+      "dur": 100
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1000,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 2100,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1000,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_early_head_release_at_t",
+   "description": "head -100 (GOOD), released at t (< t+dur-110) -> break",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_early_head_release_at_t",
+     "title": "hold_early_head_release_at_t",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2300,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 300
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 900,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2300,
+   "expected": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 150000,
+    "scoreExact": "150000",
+    "accuracy": 15.0,
+    "accuracyExact": "15",
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GOOD",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 1
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 150000,
+    "accuracy": 15.0,
+    "maxCombo": 1,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      900,
+      0,
+      "head",
+      "GOOD"
+     ],
+     [
+      1000,
+      0,
+      "tail",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_break_then_repress",
+   "description": "after a hold break, re-pressing does not revive the tail",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_break_then_repress",
+     "title": "hold_break_then_repress",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 600
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1200,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1250,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1700,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2020,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 3000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "scoreExact": "2000000/3",
+    "accuracy": 66.66666666666667,
+    "accuracyExact": "200/3",
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "accuracy": 66.66666666666667,
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1200,
+      0,
+      "tail",
+      "MISS"
+     ],
+     [
+      2000,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_then_tap_same_lane",
+   "description": "hold released within tolerance, then a tap in the same lane",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_then_tap_same_lane",
+     "title": "hold_then_tap_same_lane",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 400
+     },
+     {
+      "t": 1500,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1300,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1300,
+      0,
+      "tail",
+      "PERFECT"
+     ],
+     [
+      1500,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "hold_with_taps_other_lanes",
+   "description": "taps in other lanes while a hold is active",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "hold_with_taps_other_lanes",
+     "title": "hold_with_taps_other_lanes",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 1000
+     },
+     {
+      "t": 1200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1500,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 1800,
+      "lane": 3,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1200,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1220,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1800,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1820,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 2100,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 3000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 5,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 5,
+    "judged": 5,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 5,
+    "combo": 5,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 5,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 5,
+    "judged": 5,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 5,
+    "combo": 5,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1200,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1800,
+      3,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2000,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "two_holds_one_breaks",
+   "description": "two-lane hold chord; lane1 breaks at 1200, lane0 released at 1450 (ok)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "two_holds_one_breaks",
+     "title": "two_holds_one_breaks",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     },
+     {
+      "t": 1000,
+      "lane": 1,
+      "type": "hold",
+      "dur": 500
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1200,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1450,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 750000,
+    "scoreExact": "750000",
+    "accuracy": 75.0,
+    "accuracyExact": "75",
+    "maxCombo": 2,
+    "combo": 1,
+    "rank": "C",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": "MISS"
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 750000,
+    "accuracy": 75.0,
+    "maxCombo": 2,
+    "combo": 1,
+    "rank": "C",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1000,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1200,
+      1,
+      "tail",
+      "MISS"
+     ],
+     [
+      1450,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "combo_sequence",
+   "description": "P P P M P P -> maxCombo 3, final combo 2",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "combo_sequence",
+     "title": "combo_sequence",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 4500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1500,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 2500,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 3000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 3500,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2020,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 3000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 3020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 3500,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 3520,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 4500,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 5,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 833333,
+    "scoreExact": "2500000/3",
+    "accuracy": 83.33333333333333,
+    "accuracyExact": "250/3",
+    "maxCombo": 3,
+    "combo": 2,
+    "rank": "B",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 5,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 6,
+    "judged": 6,
+    "score": 833333,
+    "accuracy": 83.33333333333333,
+    "maxCombo": 3,
+    "combo": 2,
+    "rank": "B",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2000,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3000,
+      3,
+      "head",
+      "MISS"
+     ],
+     [
+      3000,
+      4,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3500,
+      5,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "all_perfect_mixed",
+   "description": "full combo with taps and holds: score 1,000,000, accuracy 100, S",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "all_perfect_mixed",
+     "title": "all_perfect_mixed",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3400,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1250,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1500,
+      "lane": 2,
+      "type": "hold",
+      "dur": 300
+     },
+     {
+      "t": 1500,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 400
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1250,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1270,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1500,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1500,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 1800,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 2400,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 3400,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 7,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 7,
+    "judged": 7,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 7,
+    "combo": 7,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     }
+    ],
+    "counts": {
+     "PERFECT": 7,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 7,
+    "judged": 7,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 7,
+    "combo": 7,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1250,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      3,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1800,
+      2,
+      "tail",
+      "PERFECT"
+     ],
+     [
+      2000,
+      4,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2400,
+      4,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "all_miss",
+   "description": "no input at all: score 0, accuracy 0, rank D",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "all_miss",
+     "title": "all_miss",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2500,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1200,
+      "lane": 1,
+      "type": "hold",
+      "dur": 300
+     },
+     {
+      "t": 1500,
+      "lane": 2,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [],
+   "endTime": 2500,
+   "expected": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 4
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 0,
+    "scoreExact": "0",
+    "accuracy": 0.0,
+    "accuracyExact": "0",
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": "MISS"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 4
+    },
+    "total": 4,
+    "judged": 4,
+    "score": 0,
+    "accuracy": 0.0,
+    "maxCombo": 0,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      2500,
+      0,
+      "head",
+      "MISS"
+     ],
+     [
+      2500,
+      1,
+      "head",
+      "MISS"
+     ],
+     [
+      2500,
+      1,
+      "tail",
+      "MISS"
+     ],
+     [
+      2500,
+      2,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "score_half_rounds_up",
+   "description": "exact score 20312.5 must round half UP to 20313 (Python's banker's round() gives 20312)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "score_half_rounds_up",
+     "title": "score_half_rounds_up",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 14600,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 1600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 1800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 2400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 2600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 3200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 3400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 3600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 4200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 4400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 4600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 5200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 5400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 5600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 6200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 6400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 6600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 7000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 7200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 7400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 7600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 7800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 8000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 8200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 8400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 8600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 8800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 9000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 9200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 9400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 9600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 9800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 10000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 10200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 10400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 10600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 10800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 11000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 11200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 11400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 11600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 11800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 12000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 12200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 12400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 12600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 12800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 13000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 13200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 13400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 13600,
+      "lane": 3,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1310,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1330,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 14600,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 62
+    },
+    "total": 64,
+    "judged": 64,
+    "score": 20313,
+    "scoreExact": "40625/2",
+    "accuracy": 2.03125,
+    "accuracyExact": "65/32",
+    "maxCombo": 2,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 0,
+     "GOOD": 1,
+     "MISS": 62
+    },
+    "total": 64,
+    "judged": 64,
+    "score": 20313,
+    "accuracy": 2.03125,
+    "maxCombo": 2,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1310,
+      1,
+      "head",
+      "GOOD"
+     ],
+     [
+      14600,
+      2,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      3,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      4,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      5,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      6,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      7,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      8,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      9,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      10,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      11,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      12,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      13,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      14,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      15,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      16,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      17,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      18,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      19,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      20,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      21,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      22,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      23,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      24,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      25,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      26,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      27,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      28,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      29,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      30,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      31,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      32,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      33,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      34,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      35,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      36,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      37,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      38,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      39,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      40,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      41,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      42,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      43,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      44,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      45,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      46,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      47,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      48,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      49,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      50,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      51,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      52,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      53,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      54,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      55,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      56,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      57,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      58,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      59,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      60,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      61,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      62,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      63,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "score_float_summation",
+   "description": "15P/14G/13D/22M of 64: exact score 448437.5 must give 448438 (float-summation trap)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "score_float_summation",
+     "title": "score_float_summation",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 14600,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 1600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 1800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 2400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 2600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 3200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 3400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 3600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 3800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 4200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 4400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 4600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 4800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 5200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 5400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 5600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 5800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 6200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 6400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 6600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 6800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 7000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 7200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 7400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 7600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 7800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 8000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 8200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 8400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 8600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 8800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 9000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 9200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 9400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 9600,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 9800,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 10000,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 10200,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 10400,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 10600,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 10800,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 11000,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 11200,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 11400,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 11600,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 11800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 12000,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 12200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 12400,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 12600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 12800,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 13000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 13200,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 13400,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 13600,
+      "lane": 3,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1200,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1220,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1400,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1420,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1600,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1620,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 1800,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1820,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2000,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2020,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 2200,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2220,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 2400,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 2420,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 2600,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 2620,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2800,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2820,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 3000,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 3020,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 3200,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 3220,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 3400,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 3420,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 3600,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 3620,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 3800,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 3820,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 4050,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 4070,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 4250,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 4270,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 4450,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 4470,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 4650,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 4670,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 4850,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 4870,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 5050,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 5070,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 5250,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 5270,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 5450,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 5470,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 5650,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 5670,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 5850,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 5870,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 6050,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 6070,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 6250,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 6270,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 6450,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 6470,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 6650,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 6670,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 6890,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 6910,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 7090,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 7110,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 7290,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 7310,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 7490,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 7510,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 7690,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 7710,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 7890,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 7910,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 8090,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 8110,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 8290,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 8310,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 8490,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 8510,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 8690,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 8710,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 8890,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 8910,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 9090,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 9110,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 9290,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 9310,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 14600,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 15,
+     "GREAT": 14,
+     "GOOD": 13,
+     "MISS": 22
+    },
+    "total": 64,
+    "judged": 64,
+    "score": 448438,
+    "scoreExact": "896875/2",
+    "accuracy": 44.84375,
+    "accuracyExact": "1435/32",
+    "maxCombo": 42,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "GOOD",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 15,
+     "GREAT": 14,
+     "GOOD": 13,
+     "MISS": 22
+    },
+    "total": 64,
+    "judged": 64,
+    "score": 448438,
+    "accuracy": 44.84375,
+    "maxCombo": 42,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1200,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1400,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1600,
+      3,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1800,
+      4,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2000,
+      5,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2200,
+      6,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2400,
+      7,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2600,
+      8,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2800,
+      9,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3000,
+      10,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3200,
+      11,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3400,
+      12,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3600,
+      13,
+      "head",
+      "PERFECT"
+     ],
+     [
+      3800,
+      14,
+      "head",
+      "PERFECT"
+     ],
+     [
+      4050,
+      15,
+      "head",
+      "GREAT"
+     ],
+     [
+      4250,
+      16,
+      "head",
+      "GREAT"
+     ],
+     [
+      4450,
+      17,
+      "head",
+      "GREAT"
+     ],
+     [
+      4650,
+      18,
+      "head",
+      "GREAT"
+     ],
+     [
+      4850,
+      19,
+      "head",
+      "GREAT"
+     ],
+     [
+      5050,
+      20,
+      "head",
+      "GREAT"
+     ],
+     [
+      5250,
+      21,
+      "head",
+      "GREAT"
+     ],
+     [
+      5450,
+      22,
+      "head",
+      "GREAT"
+     ],
+     [
+      5650,
+      23,
+      "head",
+      "GREAT"
+     ],
+     [
+      5850,
+      24,
+      "head",
+      "GREAT"
+     ],
+     [
+      6050,
+      25,
+      "head",
+      "GREAT"
+     ],
+     [
+      6250,
+      26,
+      "head",
+      "GREAT"
+     ],
+     [
+      6450,
+      27,
+      "head",
+      "GREAT"
+     ],
+     [
+      6650,
+      28,
+      "head",
+      "GREAT"
+     ],
+     [
+      6890,
+      29,
+      "head",
+      "GOOD"
+     ],
+     [
+      7090,
+      30,
+      "head",
+      "GOOD"
+     ],
+     [
+      7290,
+      31,
+      "head",
+      "GOOD"
+     ],
+     [
+      7490,
+      32,
+      "head",
+      "GOOD"
+     ],
+     [
+      7690,
+      33,
+      "head",
+      "GOOD"
+     ],
+     [
+      7890,
+      34,
+      "head",
+      "GOOD"
+     ],
+     [
+      8090,
+      35,
+      "head",
+      "GOOD"
+     ],
+     [
+      8290,
+      36,
+      "head",
+      "GOOD"
+     ],
+     [
+      8490,
+      37,
+      "head",
+      "GOOD"
+     ],
+     [
+      8690,
+      38,
+      "head",
+      "GOOD"
+     ],
+     [
+      8890,
+      39,
+      "head",
+      "GOOD"
+     ],
+     [
+      9090,
+      40,
+      "head",
+      "GOOD"
+     ],
+     [
+      9290,
+      41,
+      "head",
+      "GOOD"
+     ],
+     [
+      14600,
+      42,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      43,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      44,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      45,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      46,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      47,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      48,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      49,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      50,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      51,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      52,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      53,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      54,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      55,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      56,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      57,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      58,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      59,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      60,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      61,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      62,
+      "head",
+      "MISS"
+     ],
+     [
+      14600,
+      63,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "rank_boundary_c_70",
+   "description": "3 GREATs: accuracy exactly 70 -> rank C (float 69.999...)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "rank_boundary_c_70",
+     "title": "rank_boundary_c_70",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 3000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1500,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2000,
+      "lane": 2,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1050,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1070,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1550,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1570,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 2050,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2070,
+     "lane": 2,
+     "down": false
+    }
+   ],
+   "endTime": 3000,
+   "expected": {
+    "notes": [
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 3,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 700000,
+    "scoreExact": "700000",
+    "accuracy": 70.0,
+    "accuracyExact": "70",
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "C",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 0,
+     "GREAT": 3,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 700000,
+    "accuracy": 70.0,
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "C",
+    "fullCombo": true,
+    "events": [
+     [
+      1050,
+      0,
+      "head",
+      "GREAT"
+     ],
+     [
+      1550,
+      1,
+      "head",
+      "GREAT"
+     ],
+     [
+      2050,
+      2,
+      "head",
+      "GREAT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "rank_boundary_a_90",
+   "description": "6 PERFECT + 3 GREAT: accuracy exactly 90 -> rank A",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "rank_boundary_a_90",
+     "title": "rank_boundary_a_90",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 4400,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 1300,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 1600,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 1900,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 2200,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 2500,
+      "lane": 1,
+      "type": "tap"
+     },
+     {
+      "t": 2800,
+      "lane": 2,
+      "type": "tap"
+     },
+     {
+      "t": 3100,
+      "lane": 3,
+      "type": "tap"
+     },
+     {
+      "t": 3400,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1020,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1300,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 1320,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 1600,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 1620,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 1900,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 1920,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 2200,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 2220,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 2500,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 2520,
+     "lane": 1,
+     "down": false
+    },
+    {
+     "t": 2740,
+     "lane": 2,
+     "down": true
+    },
+    {
+     "t": 2760,
+     "lane": 2,
+     "down": false
+    },
+    {
+     "t": 3040,
+     "lane": 3,
+     "down": true
+    },
+    {
+     "t": 3060,
+     "lane": 3,
+     "down": false
+    },
+    {
+     "t": 3340,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 3360,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 4400,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 6,
+     "GREAT": 3,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 9,
+    "judged": 9,
+    "score": 900000,
+    "scoreExact": "900000",
+    "accuracy": 90.0,
+    "accuracyExact": "90",
+    "maxCombo": 9,
+    "combo": 9,
+    "rank": "A",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 6,
+     "GREAT": 3,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 9,
+    "judged": 9,
+    "score": 900000,
+    "accuracy": 90.0,
+    "maxCombo": 9,
+    "combo": 9,
+    "rank": "A",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1300,
+      1,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1600,
+      2,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1900,
+      3,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2200,
+      4,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2500,
+      5,
+      "head",
+      "PERFECT"
+     ],
+     [
+      2740,
+      6,
+      "head",
+      "GREAT"
+     ],
+     [
+      3040,
+      7,
+      "head",
+      "GREAT"
+     ],
+     [
+      3340,
+      8,
+      "head",
+      "GREAT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "chronology_auto_miss_before_tail",
+   "description": "hold 1000..3000 held with no further input; tap@1500 lane1 missed. The miss (due 1611) happens before the tail (3000) so maxCombo is 1 regardless of how often update() is called (a 60fps simulator gets 1; SPEC §7 requires identical results)",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "chronology_auto_miss_before_tail",
+     "title": "chronology_auto_miss_before_tail",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 4000,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 2000
+     },
+     {
+      "t": 1500,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    }
+   ],
+   "endTime": 4000,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "scoreExact": "2000000/3",
+    "accuracy": 66.66666666666667,
+    "accuracyExact": "200/3",
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "accuracy": 66.66666666666667,
+    "maxCombo": 1,
+    "combo": 1,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      4000,
+      1,
+      "head",
+      "MISS"
+     ],
+     [
+      3000,
+      0,
+      "tail",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "notes_at_song_start",
+   "description": "notes at t=0 and t=50 pressed at 0",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "notes_at_song_start",
+     "title": "notes_at_song_start",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 1050,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 0,
+      "lane": 0,
+      "type": "tap"
+     },
+     {
+      "t": 50,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 0,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 0,
+     "lane": 1,
+     "down": true
+    },
+    {
+     "t": 20,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 20,
+     "lane": 1,
+     "down": false
+    }
+   ],
+   "endTime": 1050,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 850000,
+    "scoreExact": "850000",
+    "accuracy": 85.0,
+    "accuracyExact": "85",
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "B",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": null
+     },
+     {
+      "head": "GREAT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 1,
+     "GREAT": 1,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 2,
+    "judged": 2,
+    "score": 850000,
+    "accuracy": 85.0,
+    "maxCombo": 2,
+    "combo": 2,
+    "rank": "B",
+    "fullCombo": true,
+    "events": [
+     [
+      0,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      0,
+      1,
+      "head",
+      "GREAT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "double_down_during_hold",
+   "description": "SPEC 3.1.5: a second key-down while the lane's hold is active is ignored; it must not steal the tap at 1561 (delta -101) nor orphan the active tail",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "double_down_during_hold",
+     "title": "double_down_during_hold",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2561,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 500
+     },
+     {
+      "t": 1561,
+      "lane": 0,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1460,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1520,
+     "lane": 0,
+     "down": false
+    },
+    {
+     "t": 1561,
+     "lane": 0,
+     "down": true
+    },
+    {
+     "t": 1581,
+     "lane": 0,
+     "down": false
+    }
+   ],
+   "endTime": 2561,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 1000000,
+    "scoreExact": "1000000",
+    "accuracy": 100.0,
+    "accuracyExact": "100",
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "S",
+    "fullCombo": true
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "PERFECT",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 3,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 0
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 1000000,
+    "accuracy": 100.0,
+    "maxCombo": 3,
+    "combo": 3,
+    "rank": "S",
+    "fullCombo": true,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1500,
+      0,
+      "tail",
+      "PERFECT"
+     ],
+     [
+      1561,
+      1,
+      "head",
+      "PERFECT"
+     ]
+    ]
+   }
+  },
+  {
+   "name": "equal_due_tail_before_miss",
+   "description": "SPEC 3.1.2: hold end 1611 and tap auto-miss due 1501+110=1611 land in one update(); equal due time -> tail completion first, so the combo reaches 2 before the MISS",
+   "chart": {
+    "version": 1,
+    "meta": {
+     "id": "equal_due_tail_before_miss",
+     "title": "equal_due_tail_before_miss",
+     "artist": "golden",
+     "bpm": 120,
+     "offsetMs": 0,
+     "level": 1,
+     "lengthMs": 2611,
+     "audio": {
+      "type": "synth",
+      "seed": 1,
+      "style": "test"
+     }
+    },
+    "notes": [
+     {
+      "t": 1000,
+      "lane": 0,
+      "type": "hold",
+      "dur": 611
+     },
+     {
+      "t": 1501,
+      "lane": 1,
+      "type": "tap"
+     }
+    ]
+   },
+   "events": [
+    {
+     "t": 1000,
+     "lane": 0,
+     "down": true
+    }
+   ],
+   "endTime": 2611,
+   "expected": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "scoreExact": "2000000/3",
+    "accuracy": 66.66666666666667,
+    "accuracyExact": "200/3",
+    "maxCombo": 2,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false
+   },
+   "python": {
+    "notes": [
+     {
+      "head": "PERFECT",
+      "tail": "PERFECT"
+     },
+     {
+      "head": "MISS",
+      "tail": null
+     }
+    ],
+    "counts": {
+     "PERFECT": 2,
+     "GREAT": 0,
+     "GOOD": 0,
+     "MISS": 1
+    },
+    "total": 3,
+    "judged": 3,
+    "score": 666667,
+    "accuracy": 66.66666666666667,
+    "maxCombo": 2,
+    "combo": 0,
+    "rank": "D",
+    "fullCombo": false,
+    "events": [
+     [
+      1000,
+      0,
+      "head",
+      "PERFECT"
+     ],
+     [
+      1611,
+      0,
+      "tail",
+      "PERFECT"
+     ],
+     [
+      2611,
+      1,
+      "head",
+      "MISS"
+     ]
+    ]
+   }
+  }
+ ]
+}

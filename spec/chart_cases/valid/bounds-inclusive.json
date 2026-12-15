@@ -1,0 +1,41 @@
+{
+  "description": "Inclusive bounds: bpm 1000, level 1 and 20 edges, negative offsetMs, id with _ and -.",
+  "input": {
+    "version": 1,
+    "meta": {
+      "id": "0_a-b",
+      "title": "Case Base",
+      "artist": "BeatPilot Synth",
+      "bpm": 1000,
+      "offsetMs": -250.5,
+      "level": 20,
+      "lengthMs": 1,
+      "audio": {
+        "type": "synth",
+        "seed": 7,
+        "style": "electro"
+      }
+    },
+    "notes": [
+      {
+        "t": 1000,
+        "lane": 0,
+        "type": "tap"
+      },
+      {
+        "t": 1000,
+        "lane": 3,
+        "type": "tap"
+      },
+      {
+        "t": 1500,
+        "lane": 2,
+        "type": "hold",
+        "dur": 400
+      }
+    ]
+  },
+  "expect": {
+    "valid": true
+  }
+}

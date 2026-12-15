@@ -1,0 +1,9 @@
+{
+  "description": "Root must be an object.",
+  "input": [],
+  "expect": {
+    "valid": false,
+    "path": "(root)",
+    "match": "expected an object"
+  }
+}

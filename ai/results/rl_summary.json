@@ -1,0 +1,21 @@
+{
+  "episodes": 400,
+  "train_seconds": 18.8,
+  "initial_eval_accuracy": 0.0,
+  "final_eval_accuracy": 100.0,
+  "heldout_accuracy": 99.88,
+  "heldout_charts": [
+    "glass-horizon",
+    "kilowatt-comet",
+    "morning-circuit",
+    "paper-lantern-drift",
+    "prism-runner"
+  ],
+  "heldout_per_chart": {
+    "glass-horizon": 100.0,
+    "kilowatt-comet": 99.71,
+    "morning-circuit": 100.0,
+    "paper-lantern-drift": 100.0,
+    "prism-runner": 100.0
+  }
+}

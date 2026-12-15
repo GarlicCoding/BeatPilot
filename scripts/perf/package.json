@@ -1,0 +1,14 @@
+{
+  "name": "beatpilot-perf",
+  "private": true,
+  "type": "module",
+  "description": "Performance benchmarks (see docs/PERF.md). Reuses game/node_modules (rolldown); no own deps.",
+  "scripts": {
+    "build:ts": "../../game/node_modules/.bin/rolldown judge_bench.ts --platform node --format esm --file .build/judge_bench.mjs",
+    "bench:ts": "npm run build:ts && node --expose-gc .build/judge_bench.mjs",
+    "bench:ts:quick": "npm run build:ts && node --expose-gc .build/judge_bench.mjs --quick",
+    "bench:py": "python3 judge_bench.py",
+    "bench:pipeline": "python3 pipeline_bench.py",
+    "bench": "npm run bench:ts && npm run bench:py && npm run bench:pipeline"
+  }
+}
